@@ -1,0 +1,46 @@
+{
+  "users": [
+    {
+      "id": "usr-1780678483555-680",
+      "name": "Ayşe Yılmaz",
+      "role": "student",
+      "preferences": [
+        "push",
+        "email",
+        "sms"
+      ],
+      "createdAt": "2026-06-05T16:54:43.555Z"
+    },
+    {
+      "id": "usr-1780678342918-317",
+      "name": "Salih Emre Gökmen",
+      "role": "teacher",
+      "preferences": [
+        "sms"
+      ],
+      "createdAt": "2026-06-05T16:52:22.918Z"
+    }
+  ],
+  "announcements": [
+    {
+      "id": "ann-1780678391223-909",
+      "type": "exam",
+      "title": "Final Sınav Takvimi",
+      "content": "Final sınav takvimi yayınlandı. \n",
+      "priority": "urgent",
+      "createdAt": "2026-06-05T16:53:11.223Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "not-1780678391225-977",
+      "userId": "usr-1780678342918-317",
+      "userName": "Salih Emre Gökmen",
+      "channel": "sms",
+      "announcementId": "ann-1780678391223-909",
+      "message": "Salih Emre Gökmen icin SMS bildirimi: Final Sınav Takvimi",
+      "status": "sent",
+      "createdAt": "2026-06-05T16:53:11.225Z"
+    }
+  ]
+}
